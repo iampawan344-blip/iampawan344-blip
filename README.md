@@ -5,9 +5,9 @@ Full Stack Developer | React & Node.js | Open Source Enthusiast
 JavaScript, React, Node.js, Express, MongoDB, C++, Git
 
 ## 🚀 Projects
-- **StayNest**: (ek line likho ye kya karta hai)
-- **TalentFlow**: (ek line)
-- **DocuMind**: (ek line)
+- **StayNest**: 
+- **TalentFlow**:
+- **DocuMind**: 
 
 ## 📫 Contact
 - Email: iampawan344@gmail.com
