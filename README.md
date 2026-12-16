@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Pawan 👋
+Full Stack Developer | React & Node.js | Open Source Enthusiast
 
-<!--
-**iampawan344-blip/iampawan344-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠 Skills
+JavaScript, React, Node.js, Express, MongoDB, C++, Git
 
-Here are some ideas to get you started:
+## 🚀 Projects
+- **StayNest**: (ek line likho ye kya karta hai)
+- **TalentFlow**: (ek line)
+- **DocuMind**: (ek line)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact
+- Email: iampawan344@gmail.com
+- LinkedIn: linkedin.com/in/pawan-kumar-awasthi-ea07b32b6
